@@ -50,5 +50,21 @@ I'm going to refer to the following repositories:
     * packageJson
     * copy:fonts
     * misc
-* package - using `electron-packager` in buildDir
+* package - using `electron-packager` in distDir
 
+### guitar-tuner
+
+#### gulp task
+
+* default
+    1. clean
+    * bump - using `gulp-bump` with `package.json`
+    * getversion - substitute version from `package.json`
+    * styles - using `gulp-sass` from srcDir to distDir
+    * scripts - buildBundle???
+    * root - almost copy
+    * html - almost copy
+    * images - almost copy
+    * third_party - almost copy
+    * serviceworker - almost copy
+    * watch - watchBundles???
