@@ -29,8 +29,26 @@ I decided to use Polymer for a while.
 
 ## Future
 
-I'm going to refer the following repositories:
+I'm going to refer to the following repositories:
 
 * [Quramy/electron-jsx-babel-boilerplate](https://github.com/Quramy/electron-jsx-babel-boilerplate)
 * [GoogleChrome/guitar-tuner](https://github.com/GoogleChrome/guitar-tuner)
+
+### electron-jsx-babel-boilerplate
+
+#### gulp task
+
+* serve
+    * inject:css
+    * compile:scripts:watch
+    * compile:styles
+    * misc
+* build
+    * html
+        * inject:css
+    * compile:scripts - using `babel` with {js,jsx} from srcDir to distDir
+    * packageJson
+    * copy:fonts
+    * misc
+* package - using `electron-packager` in buildDir
 
